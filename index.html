@@ -1,0 +1,91 @@
+<html>
+<head>
+
+    <title>Uber Lite & Tyres Hub</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <div>
+    <h1>Uber Lite & Tyres Hub</h1>
+    <p>Welcome! Choose a service: Book a ride or order tyres.</p>
+
+   
+    <h2>Ride Booking Form</h2>
+    <div class="car-images">
+        <img src="luxurycar.jpg.avif" alt="Luxury Car" width="50">
+        <img src="standardcar.png" alt="Standard Car" width="50">
+    </div>
+
+    <form class="ride-form">
+        <ul>
+            <li>
+                Pick-up location: 
+                <input type="text" placeholder="Enter pick-up location">
+            </li>
+            <li>
+                Drop-off location: 
+                <input type="text" placeholder="Enter drop-off location">
+            </li>
+            <li>
+                Number of passengers: 
+                <input type="number" min="1" max="5">
+            </li>
+            <li>
+                Car Type: 
+                <select>
+                    <option>Luxury</option>
+                    <option>Standard</option>
+                </select>
+            </li>
+            <li>
+                Payment Method: 
+                <select>
+                    <option>Card</option>
+                    <option>Cash</option>
+                    <option>Apple Pay</option>
+                </select>
+            </li>
+        </ul>
+        <button type="submit">Book Ride</button>
+    </form>
+</div>
+    <hr>
+
+   <div>
+    <h2>Tyre Delivery & Fitting</h2>
+    <p>Order tyres and get them delivered or fitted at your location.</p>
+
+    <form class="tyre-form">
+        <ul>
+            <li>
+                Car Make & Model: 
+                <input type="text" placeholder="Enter car make & model">
+            </li>
+            <li>
+                Tyre Type: 
+                <select>
+                    <option>All-Season</option>
+                    <option>Performance</option>
+                    <option>Off-Road</option>
+                </select>
+            </li>
+            <li>
+                Quantity: 
+                <input type="number" min="1" max="8">
+            </li>
+            <li>
+                Delivery or Fitting: 
+                <select>
+                    <option>Delivery Only</option>
+                    <option>Delivery + Fitting</option>
+                </select>
+            </li>
+        </ul>
+        <button type="submit">Order Tyres</button>
+    </form>
+    </div>
+</body>
+</html>
+
